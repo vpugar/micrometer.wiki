@@ -7,7 +7,7 @@ ms     %     Task name
 -----------------------------------------
 33556  100%  
 
-* pcollection
+* pcollection (https://pcollections.org/)
 StopWatch '': running time (millis) = 506
 -----------------------------------------
 ms     %     Task name
